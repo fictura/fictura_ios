@@ -11,13 +11,13 @@ The Fictura SDK for native iOS apps written in Swift (UIKit or SwiftUI). It send
 In Xcode: **File → Add Package Dependencies…**, enter
 
 ```
-https://github.com/Apex-Byte-Technologies/fictura_ios
+https://github.com/fictura/fictura_ios
 ```
 
 and add the **FicturaSDK** library to your app target. In a `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/Apex-Byte-Technologies/fictura_ios", from: "0.1.0")
+.package(url: "https://github.com/fictura/fictura_ios", from: "0.1.0")
 // target dependency:
 .product(name: "FicturaSDK", package: "fictura_ios")
 ```
@@ -187,7 +187,7 @@ Event names, properties and batching; device ids (an app rewritten from React Na
 
 ## Flutter
 
-Flutter apps use [`fictura_flutter`](https://github.com/Apex-Byte-Technologies/fictura_flutter), which wraps this SDK. It names itself with `FicturaOptions.wrapper` and sends Dart errors through `Fictura.Wrapper.captureError`. Apps never call those two themselves.
+Flutter apps use [`fictura_flutter`](https://github.com/fictura/fictura_flutter), which wraps this SDK. It names itself with `FicturaOptions.wrapper` and sends Dart errors through `Fictura.Wrapper.captureError`. Apps never call those two themselves.
 
 ## Development
 
